@@ -1,5 +1,5 @@
 {
-  "name": "SteganoSafe",
+  "name": "Steganosafe | hide info in images",
   "description": "A high-performance, client-side steganography tool for hiding files and text inside images using LSB encoding and AES-GCM encryption.",
   "requestFramePermissions": []
 }

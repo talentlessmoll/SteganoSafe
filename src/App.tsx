@@ -248,7 +248,7 @@ export default function App() {
               <Shield className="w-5 h-5 text-zinc-950" />
             </div>
             <h1 className="text-xl font-bold tracking-tight bg-gradient-to-r from-white to-zinc-400 bg-clip-text text-transparent">
-              SteganoSafe
+              Steganosafe | hide info in images
             </h1>
           </div>
           <nav className="flex bg-zinc-800/50 p-1 rounded-xl border border-zinc-700/50">
